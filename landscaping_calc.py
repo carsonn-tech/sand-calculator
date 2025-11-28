@@ -2,7 +2,17 @@ import streamlit as st
 import pandas as pd
 
 # --- CONFIGURATION ---
-st.set_page_config(page_title="Landscape Material Calculator", page_icon="🚜")
+st.set_page_config(
+    page_title="Topdressing Sand & Mulch Calculator | Free Landscape Tool",
+    page_icon="🚜",
+    layout="centered",
+    initial_sidebar_state="collapsed",
+    menu_items={
+        'Get Help': 'https://www.linkedin.com/in/your-profile',
+        'Report a bug': "mailto:your-email@gmail.com",
+        'About': "# The Best Free Landscape Material Calculator"
+    }
+)
 
 # --- STYLE ---
 st.markdown("""
