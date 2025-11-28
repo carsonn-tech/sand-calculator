@@ -93,13 +93,13 @@ st.subheader("🛠️ Recommended Tools for this Job")
 # Dynamic recommendations based on material
 if "Sand" in material:
     st.write("For Sand Topdressing, you need a **Leveling Rake** to get it flat.")
-    st.link_button("👉 View Best Selling Leveling Rakes on Amazon", "https://www.amazon.com/s?k=lawn+leveling+rake") 
+    st.link_button("👉 Buy the #1 Rated Landzie Leveling Rake", "https://amzn.to/3M2VrFU") 
 elif "Mulch" in material:
-    st.write("Don't break your back. Use a **Heavy Duty Yard Cart**.")
-    st.link_button("👉 View Gorilla Carts on Amazon", "https://www.amazon.com/s?k=gorilla+cart")
+    st.write("Don't break your back. Use a **Gorilla Dump Cart**.")
+    st.link_button("👉 See the Gorilla Cart (Best Seller)", "https://amzn.to/4rmAJ3Q")
 else:
-    st.write("Moving heavy stone? You need a **Square Point Shovel**.")
-    st.link_button("👉 View Transfer Shovels on Amazon", "https://www.amazon.com/s?k=transfer+shovel")
+    st.write("Moving heavy stone? You need a **Commercial Grade Shovel**.")
+    st.link_button("👉 Buy Bully Tools Square Shovel (USA Made)", "https://amzn.to/4ivjA4e")
 
 # --- DISCLAIMER ---
 st.caption("---")
